@@ -1,0 +1,22 @@
+body{
+    background-color: bisque;
+}
+h1{
+    color: rgb(36, 20, 1);
+}
+p{
+    color: rgb(36, 20, 1);
+}
+button{
+    background-color: rgb(36, 20, 1);
+    color: rgb(181, 182, 124);
+    border-radius: 12px;
+}
+button:hover{
+    color: #a5fc1a;
+}
+li{
+    color: rgb(1, 14, 8);
+    padding: 12px;
+    border-radius: 12px;
+}
